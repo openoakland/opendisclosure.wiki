@@ -3,17 +3,16 @@ _Here's a list of resources our team uses to manage the project._
 
 The live site: http://www.opendisclosure.io
 
-Slack Channel: https://openoakland.slack.com/messages/open-disclosure/
+[Slack Open Disclosure Channel] (https://openoakland.slack.com/messages/open-disclosure/)
  - Team communications, links, files are ideas all go here. 
 
-Trello Board Brainstorm: https://trello.com/b/KSk0K4fF/opendisclosure-roadmap-brainstorms
+[Trello Board Brainstorm] (https://trello.com/b/KSk0K4fF/opendisclosure-roadmap-brainstorms)
  - Roadmap brainstorm for Open Disclosure 2.0
 
-Open Disclosure Google Group: https://groups.google.com/forum/#!forum/open-disclosure
+[Open Disclosure Google Group] (https://groups.google.com/forum/#!forum/open-disclosure)
  - Often neglected, but good for contacting the entire team. 
 
 
 ***
-OpenDisclosure v2 Competitive Analysis:
-https://docs.google.com/spreadsheets/d/1YW64Kkd7duyxd7zX6JQwWNAP4zlsJqNiy9v0_-LVtmE/edit#gid=0
+[OpenDisclosure v2 Competitive Analysis spreadsheet] (https://docs.google.com/spreadsheets/d/1YW64Kkd7duyxd7zX6JQwWNAP4zlsJqNiy9v0_-LVtmE/edit#gid=0)
 

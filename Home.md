@@ -11,3 +11,9 @@ Trello Board Brainstorm: https://trello.com/b/KSk0K4fF/opendisclosure-roadmap-br
 
 Open Disclosure Google Group: https://groups.google.com/forum/#!forum/open-disclosure
  - Often neglected, but good for contacting the entire team. 
+
+
+***
+OpenDisclosure v2 Competitive Analysis:
+https://docs.google.com/spreadsheets/d/1YW64Kkd7duyxd7zX6JQwWNAP4zlsJqNiy9v0_-LVtmE/edit#gid=0
+

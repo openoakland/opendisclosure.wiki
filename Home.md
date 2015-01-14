@@ -1,4 +1,4 @@
-# Welcome to the Open Disclosure Oakland wiki!
+### Welcome to the Open Disclosure Oakland wiki!
 
 The live site: http://www.opendisclosure.io
 

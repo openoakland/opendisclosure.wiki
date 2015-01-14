@@ -1,5 +1,5 @@
 ### Welcome to the Open Disclosure Oakland wiki!
-_Here's a list of resources our team uses to manage the project. _
+_Here's a list of resources our team uses to manage the project._
 
 The live site: http://www.opendisclosure.io
 

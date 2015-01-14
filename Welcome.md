@@ -19,3 +19,5 @@ The live site: http://www.opendisclosure.io
 [OD 2.0](https://docs.google.com/document/d/1S-OB2LePLvUYBTR_8Ho8h2F78NOqFqXW5kOTLHqdNRo/edit) _What’s in our next big release?_
 
 [Raw FPPC (Fair Political Practices Commission - California State Ethics Commission) Data on Socrata](https://data.oaklandnet.com/browse?tags=fppc)
+
+[Tentative sitemap for Open Disclosure 2.0](https://openoakland.slack.com/files/amanda-richardson/F03A8MPR5/open_disclosure_2.0.pdf)

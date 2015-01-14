@@ -16,3 +16,4 @@ The live site: http://www.opendisclosure.io
 ***
 [OpenDisclosure v2 Competitive Analysis spreadsheet] (https://docs.google.com/spreadsheets/d/1YW64Kkd7duyxd7zX6JQwWNAP4zlsJqNiy9v0_-LVtmE/edit#gid=0)
 
+[OD 2.0](https://docs.google.com/document/d/1S-OB2LePLvUYBTR_8Ho8h2F78NOqFqXW5kOTLHqdNRo/edit)

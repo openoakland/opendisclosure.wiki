@@ -10,7 +10,7 @@ The live site: http://www.opendisclosure.io
  - Roadmap brainstorm for Open Disclosure 2.0
 
 [Open Disclosure Google Group] (https://groups.google.com/forum/#!forum/open-disclosure)
- - Often neglected, but good for contacting the entire team. 
+ - Often neglected, but useful for contacting the entire team. 
 
 
 ***
